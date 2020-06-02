@@ -35,26 +35,28 @@ To learn more about who can apply for membership and access to the database, ple
 
 === Log in ===
 To access FADAMA, enter your account email and password on the FADAMA log-in page:
-[[File:Log in page.jpg|center|1000px]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/log_in.jpg]]
 
 By clicking the '''SIGN IN''' button, you will be directed to the your personal main page of the database, where you can enter cases and where all your existing cases will be displayed:
-[[File:FADAMA landing page.jpg|center|1000px]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/landing_page.jpg]]
 
 Remember that if you are a new member and have not entered any cases your page will be blank.
 
 === Database interface ===
 Your personal main page of the database is where you will manage your cases:
-[[File:FADAMA landing page.jpg|center|1000px]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/landing_page.jpg]]
 
 Here you will also have access to the two main menus of the database. The top menu includes '''MY CASES''', '''SEARCH''', '''FAQ''' and '''CONTACT US'''.
-[[File:Top menu main page.jpg|1000px|center|Top menu display]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/top%20menu%20main%20page.jpg]]
 * No matter where you are in the database, clicking on '''MY CASES''' will direct you back to the main page. 
 * '''SEARCH''' will direct you to the '''Search Cases''' page. See [[FADAMA User Tutorial#Search and data download|Search and data download]] section for more details.
 * '''FAQ''' will direct you to the FAQ page, where we included the FADAMA Goals, Scope and Impact statement and some commonly asked questions.
 * If you have any concerns or questions that weren't answered in the FAQ. '''CONTACT US''' will direct you to a page where you can send a message to the FADAMA database committee. See [[FADAMA User Tutorial#FAQ and contact us|FAQ and contact us]].
 
 The left menu panel includes '''MY CASES''', '''ADD CASE''', '''SEARCH''', '''PROFILE''' and '''LOGOUT'''.
-[[File:Landing page - left panel.jpg|100px|center]] 
+
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/landing_page%20-%20left%20menu.jpg|100px]] 
+
 * '''MY CASES''' will direct you back to the main page. 
 * '''ADD CASE''' will direct you to start a new case submission. See [[FADAMA User Tutorial#Start a new submission|Start a new submission]]. 
 * '''SEARCH''' will direct you to the '''Search Cases''' page. See [[FADAMA User Tutorial#Search and data download|Search and data download]] section for more details. 
@@ -67,56 +69,56 @@ The left menu panel includes '''MY CASES''', '''ADD CASE''', '''SEARCH''', '''PR
 
 === Start a new submission ===
 To start a new case, click on '''ADD CASE''' from the left menu panel:
-[[File:Select add case.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/select%20add%20case.jpg]]
 
 You will be directed to the '''Case Information''' page:
-[[File:Case info blank.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20info%20blank.jpg]]
 This page is where you will fill in the basic information pertaining to your case. There are several separate sections to complete, including:
 
 * The '''General Case Information''' section is where you will be asked to enter Case Year, Case Number and Case Agency. Case Year and Case number are ''required'' for all cases. Case Number and Case Agency are for tracking purpose only, and will '''''NOT''''' be made available to other users. To learn more about how FADAMA ensure user privacy, please refer to the FAQ on our website [https://www-app.igb.illinois.edu/sofadb/faq.php#FADAMAuserprivacy FAQ - user privacy]. Please enter the real case number instead of a fake number as it is easier for you to track cases and facilitate data sharing with FDB if you choose to opt-in (see below).
-[[File:Case info filled in gen case info.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20info%20filled%20in_gen%20case%20info.jpg]]
 
 * The '''Biological Profile: Forensic Anthropology Case Estimation''' section is where you will enter the ''estimated'' biological profile of the individual.
-[[File:Case info filled in bp estimate.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20info%20filled%20in_bp%20estimate.jpg]]
 
 * The '''Biological Profile: Actual Identified Information''' section is where you will be asked to provide the ''actual'' biological profile of the identified individual.
-[[File:Case info filled in bp actual.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20info%20filled%20in_bp%20actual.jpg]]
 
 * The '''Background Case Knowledge''' section is where you check the box(es) corresponding to which component(s) of the biological profile was/were known when you conducted the analysis.
-[[File:Case info filled in background.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20info%20filled%20in_background.jpg]]
 
 * Make sure you read carefully and check both boxes in the '''Case Data Submission Permissions''' section to certify that you have proper permission to submit all case-related data to FADAMA and that no identifiable information pertaining to the subject or to your agency was included in this submission.
-[[File:Case info filled in permission.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20info%20filled%20in%202_permission.jpg]]
 
 * The next section is the '''FDB Data Sharing Option''' section. In this section you can specify whether you would like to share your case data (e.g. cranial and postcranial measurements) directly with the Forensic Anthropology Data Bank (FDB). 
-[[File:Case info filled in 2 FDB.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20info%20filled%20in%202_FDB.jpg]]
 '''NOTE:''' If you choose to share your data with the FDB, this sharing is not anonymous. FDB will have access to case number as well as your identity to ensure there is not duplicate in the database.
 
 * The '''Case Notes''' section allows you to enter relevant information regarding the estimation of the biological profile of the individual. For some examples on how to utilize this section, see '''[[FADAMA User Tutorial#Case Notes|Case Notes]]''' section of this tutorial.
-[[File:Case info filled in notes.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20info%20filled%20in%202_notes.jpg]]
 '''NOTE: Please do not put any identifying information regarding the decedent of the case or your agency in the Case Notes section as this will be shared with other FADAMA users once the case is submitted.'''
 
 To learn more about how FADAMA ensure case privacy, please refer to the FAQ on our website [https://www-app.igb.illinois.edu/sofadb/faq.php#casePrivacy FAQ - case privacy].
 
 After making sure everything is correctly filled in, click on '''Save Case''' at the top of the '''Case Information''' page:
-[[File:Case info filled in save.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20info%20filled%20in_save.jpg]]
 
 After your case information is saved, a message appear that indicates the case information was successfully saved and you will be automatically directed to the '''Manage Case Methods''' tab so you can proceed to add details on the methods used for the case (See [[FADAMA User Tutorial#Add methods|Add methods]]):
-[[File:Case added.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20added.jpg]]
 
 If you tried to leave the page before clicking '''Save Case''', a warning message will appear:
-[[File:Error prompt.jpg|500px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/error%20prompt.jpg]]
 
 === Add methods ===
 Methods and method outcomes in FADAMA are added one at a time following the steps below:
 First, use the drop-down menu on the '''Manage Case Methods''' tab to select a component of biological profile:
-[[File:Add methods 1.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/add%20methods_1.jpg]]
 
 Following the selection of the biological profile component, a second drop-down menu will appear which allows you to select a particular method to be added:
-[[File:Add methods 2.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/add%20methods_2.jpg]]
 
 After a method is selected, the corresponding method information page will be displayed:
-[[File:Add methods 3.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/add%20methods_3.jpg]]
 In this example, you are prompted to select a method outcome and corresponding scores of each feature used.
 
 '''NOTE:''' For each component of the biological profile, you will be asked to provide a method outcome for the method you selected. '''''We ask that you provide your own inference/interpretation of the outcome given by the method. For example, for sex estimation using the Phenice scores, indicate whether the results of this method suggested female, probable female, male, probable male, or indeterminate sex to you.'''''
@@ -125,33 +127,33 @@ In this example, you are prompted to select a method outcome and corresponding s
 * '''Ancestry''' You will be asked to select one of '''Estimated Group Affiliation from this method''' from the drop-down menu.
 * '''Stature:''' You will be asked to enter the '''Estimated Stature from this method.''' 
 Once everything is properly selected, click the '''Save Method''' button:
-[[File:Add methods save method.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/add%20methods_save%20method.jpg]]
 
 The method and its data will be saved to this case, you can check this under the '''Currently Added Methods''' section:
-[[File:Add methods 4.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/add%20methods_4.jpg]]
 
 Repeat the above steps until all methods used in the current case were added.
 
 In some instances, you might want to select multiple options in the selection menu. You can do this by holding ''Ctrl'' (for PC) or by holding ''command'' (for Mac) while you make your selection:
-[[File:Add methods select multiple2.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/add%20methods_select%20multiple.jpg]]
 
 Depending on the methods, sometimes you will be prompted to enter the data using a text box. In this stature method example, you are asked to enter the estimated outcome and multiple measurements ''in addition to'' making a few selections, including which stature formula(s) were used in the analysis:
-[[File:Add methods enter measurements 2.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/add%20methods_enter%20measurements.jpg]]
 
 This data can also be saved by clicking the '''Save Method''' button:
-[[File:Add methods stature save.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/add%20methods_stature_save.jpg]]
 
 === Submit a case ===
 Once a case and its data (methods used and their outcomes and details) were added, you can find it on your personal main page (use '''MY CASES''' tab in either the top menu or the left menu panel to return to your main page).
 The most recently added case will be displayed at the top of your list of cases:
-[[File:Case submission case added.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20submission_case%20added.jpg]]
 Right now the case isn't available to other FADAMA users as it only exists on your personal main page.
 
 To submit a case to FADAMA and make it available to other FADAMA users, click the '''Submit''' hyperlink:
-[[File:Case submission submit.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20submission_submit.jpg]]
 
 Your case will immediately be submitted to the user-accessible database. You can verify this by checking the '''Date Submitted''' column:
-[[File:Case submission submitted.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20submission_submited.jpg]]
 
 Submitting a case to the user-accessible database (and therefore making it available to other FADAMA users) means that other users can now download your case data (estimated biological profile, actual biological profile, methods used and each individual method outcome). '''Please note that case number and case agency will NOT be submitted. In addition, to ensure user anonymity, the case is not linked to you in any way on the user-accessible database.'''
 
