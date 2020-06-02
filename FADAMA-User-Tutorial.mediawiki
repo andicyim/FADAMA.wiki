@@ -15,21 +15,21 @@ __TOC__
 == Access and membership ==
 === Membership registration ===
 If you are not a member but wish to register for membership, click on the '''Not a Member Yet?''' hyperlink on the log-in page:
-[[File:Log in - not a member.jpg|center|1000px]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/log_in%20-%20not%20a%20member.jpg]]
 
 You will be directed to the '''Membership Registration''' page:
-[[File:FADAMA membership registration empty0324.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/membership%20registration.jpg]]
 
 Fill in the information requested on this page:
-[[File:Filled in membership registration.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/filled%20in%20membership%20registration.jpg]]
 
 Make sure all the information you filled in are correct, then click on the '''Register''' button:
-[[File:Filled in membership registration 2.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/filled%20in%20membership%20registration%202.jpg]]
 
 You will receive an email confirming your membership registration request has been received. The database committee will review your membership request and you will be notified in about a week regarding whether your membership request has been granted.
 
 If you are not a full member of a recognized forensic organization, please make sure you have your sponsor information correctly filled in:
-[[File:Filled in membership registration not a member.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/filled%20in%20membership%20registration%20not%20a%20member.jpg]]
 
 To learn more about who can apply for membership and access to the database, please refer to the FAQ on our website [https://www-app.igb.illinois.edu/sofadb/faq.php#FADAMAusers FAQ - targeted user]
 
