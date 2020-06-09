@@ -159,49 +159,49 @@ Submitting a case to the user-accessible database (and therefore making it avail
 
 === Edit case information ===
 If you wish to edit case information of an existing case, click the '''Edit''' hyperlink on the main page. You can access your main page by clicking '''MY CASES''' in either the top menu or the left menu panel.
-[[File:Case submission 2 edit.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20submission%202_edit.jpg]]
 
 You will be directed to the '''Edit Case Information''' page where you can edit the general case information and manage case methods:
-[[File:Edit case information 1.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/edit%20case%20information_1.jpg]]
 
 Click '''Save Case''' to save your edits to the '''General Case Information''' section before you proceed to make edits to the methods:
-[[File:Edit case information save.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/edit%20case%20information_save.jpg]]
 
 Under the '''Manage Case Methods''' tab you can add new methods used (see [[FADAMA User Tutorial#Add methods|Add methods]]), edit existing methods, or delete methods added to the case:
-[[File:Edit case information manage methods.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/edit%20case%20information_manage%20methods.jpg]]
 
 You can edit a method by clicking the '''Edit''' hyperlink under the '''Currently Added Methods''' section:
-[[File:Edit case information edit methods.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/edit%20case%20information_edit%20methods.jpg]]
 
 It will direct you to the '''Edit Case Methods''' page where you can make your edits:
-[[File:Edit case information edit methods 2.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/edit%20case%20information_edit%20methods%202.jpg]]
 
 Click '''Save Edits''' to save:
-[[File:Edit case information edit methods save.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/edit%20case%20information_edit%20methods%20save.jpg]]
 
 You can also delete an existing method by clicking the '''Remove''' button:
-[[File:Edit case information delete methods.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/edit%20case%20information_delete%20methods.jpg]]
 
 === Withdraw a case ===
 To withdraw a case means this case will no longer be accessible to other FADMA users but will remain on your main page.
 
 This is easily done by clicking the '''Withdraw''' hyperlink:
-[[File:Withdraw case.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/withdraw%20case.jpg]]
 
 The hyperlink will change to '''Submit''' indicating that the case is now fully withdrawn from the user-accessible database and can be submitted again in the future. Note that the '''Date Submitted''' will also change indicating that the status of the case has been updated:
-[[File:Withdraw case status change.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/withdraw%20case_status%20change.jpg]]
 
 === Delete a case ===
 Delete a case means that the case and its data will be completely removed from FADAMA. It will no longer be available to you on your personal main page, and will not appear in any future backup.
 
 To delete a case, simply click the '''Delete''' button:
-[[File:Delete case.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/deleta%20case.jpg]]
 
 A warning message will appear, make sure you want to proceed before clicking OK:
-[[File:Deleta case warning2.jpg|500px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/deleta%20case_warning.jpg]]
 
 The case will be removed from the database:
-[[File:Delete case post deletion.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/deleta%20case_post%20deletion.jpg]]
 
 However, we cannot remove cases from any data that was already downloaded by our users. This means that you will not be able to remove cases from any past download or any past backup.
 
