@@ -261,16 +261,16 @@ Again, you can select whether you want cases where all the selected components o
 
 ==== Search By Method ====
 '''Search By Method''' allows you to search for cases where one or more particular methods were used.
-[[File:Search cases byMethod.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byMethod.jpg]]
 
 Use the drop-down multiselect menu for each component of biological profile to select one or more methods by checking corresponding checkboxes: <br>
-[[File:Search cases byMethod sex.jpg|750px]] 
-[[File:Search cases byMethod age.jpg|750px]]
-[[File:Search cases byMethod ancestry.jpg|750px]]
-[[File:Search cases byMethod stature.jpg|750px]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byMethod_sex.jpg]] 
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byMethod_age.jpg]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byMethod_ancestry.jpg]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byMethod_stature.jpg]]
 
 Use the '''Search for cases that contain:''' drop-down menu to select whether you want to search for cases where all checked methods were performed ('''All Selected Methods''') or you want to search for cases where one of the checked methods was performed ('''At Least One of Selected Methods'''):
-[[File:Search cases byMethod oneORmore.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byMethod_oneORmore.jpg]]
 
 === Search results and data download ===
 Use a combination of the above functionalities and the '''List Cases That Meet:''' drop-down menu in the '''Search Options''' section to specify a set of criteria that is best suitable for your intended purposes:
