@@ -211,53 +211,53 @@ However, we cannot remove cases from any data that was already downloaded by our
 
 === Search cases ===
 To access '''Search Cases''' page, click on '''Search''' in the left menu panel:
-[[File:Search selection left2.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_selection_left.jpg]]
 
 You can also access the '''Search Cases''' page from the top menu:
-[[File:Search selection top.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_selection_top.jpg]]
 
 Both options will take you to the '''Search Cases''' page:
-[[File:Search cases main.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_main2.jpg]]
 
 This page is where you can use our search engine to search for all cases submitted by FADAMA users matching a set of specific criteria. 
 
 ==== Search By Identification Information ====
 The first section ('''Search By Identification Information''') allows you to specify biological information regarding the decedent of the case as search criteria.
-[[File:Search cases byIDinfo.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byIDinfo.jpg]]
 
 For example, you can search for all cases where the decedent is a male individual by using a drop-down menu in the '''Identified Sex''' section to select Male.
-[[File:Search cases byIDinfo male selected.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byIDinfo_male_selected.jpg]]
 
 To start searching, scroll down to the '''Search Options''' section and click on the '''Search''' button:
-[[File:Search cases byIDinfo male selected start searching.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byIDinfo_male_selected_start_searching.jpg]]
 
 Since we've only specified one criteria, you can leave the '''List Cases That Meet:''' drop-down menu as is:
-[[File:Search cases byIDinfo male selected all criteria.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byIDinfo_male_selected_all_criteria.jpg]]
 
 You can specify more than one search criterion, here ''both'' sex and age of the decedent were specified, clicking the '''Search''' button now will prompt the database to search for cases where the decedent is male '''''AND''''' older than 18 years old:
-[[File:Search cases byIDinfo male adult selected.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byIDinfo_male_adult_selected.jpg]]
 
 In '''Search Options''', you can select '''At Least One of Selected Criteria''' from the '''List Cases that Meet:''' drop-down menu to search for cases where the decedent is male '''''AND/OR''''' older than 18 years old:
-[[File:Search cases at least one.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_at_least_one.jpg]]
 
 For race/ethnicity, use the checkboxes to specify one or more search criteria relating to the decedent's race/ethnicity:
-[[File:Search cases byIDinfo ancestry HL.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byIDinfo_ancestry_HL.jpg]]
 
 Select '''At Least One of Selected Race/Ethnicities''' to search for cases where the decedent identified as one of the selected races/ethnicities:
-[[File:Search cases byIDinfo ancestry atleastone.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byIDinfo_ancestry_atleastone.jpg]]
 
 ==== Search By Forensic Anthropology Report Information ====
 The '''Search By Forensic Anthropology Report Information''' section allows you to set criteria for “Case Year” and select which component of the biological profile was estimated.
-[[File:Search cases byFAinfo.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byFAinfo.jpg]]
 
 For '''Case Year''', you can choose from the drop-down menu whether you want to search for cases '''On or After''', '''On or Before''' a given year, or if you want to search for cases from a particular year only ('''Only''').
-[[File:Search cases byFAinfo case yr.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byFAinfo_case_yr.jpg]]
 
 For components of biological profile, you can limit your search results to cases where one or more components of biological profile were estimated by checking the boxes in '''Practitioner Estimated'''.
-[[File:Search cases byFAinfo biological profile.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byFAinfo_biological%20profile.jpg]]
 
 Again, you can select whether you want cases where all the selected components of biological profile were estimated (by selecting '''All Selected Estimations'''), or at least one of the selected components of biological profile was estimated (by selecting '''At Least One of Selected Estimations''') from the '''Search for cases that contain''' drop-down menu.
-[[File:Search cases byFAinfo biological profile match one or all.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_byFAinfo_biological%20profile_match%20one%20or%20all.jpg]]
 
 ==== Search By Method ====
 '''Search By Method''' allows you to search for cases where one or more particular methods were used.
