@@ -274,31 +274,31 @@ Use the '''Search for cases that contain:''' drop-down menu to select whether yo
 
 === Search results and data download ===
 Use a combination of the above functionalities and the '''List Cases That Meet:''' drop-down menu in the '''Search Options''' section to specify a set of criteria that is best suitable for your intended purposes:
-[[File:Search cases search criteria multiple.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_search%20criteria%20multiple.jpg]]
 This drop-down menu controls all of the above sections. That is, you can search for cases that have at least one of the criteria OR all of the criteria you specified in the above sections.
 
 After specifying a set of criteria, clicking on the '''Search''' button:
-[[File:Search cases search button.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_search%20button.jpg]]
 
 This will direct you to the search results page, where all cases matching the selected criteria will be displayed in a summary table:
-[[File:Search results summary.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search%20results%20summary.jpg]]
 
 Clicking on the '''Export Case Data''' button will prompt the database to initiate the download of a CSV file containing all the case data:
-[[File:Search results summary export data HL.jpg|1000px|center]] 
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search%20results%20summary%20export_data_HL.jpg]] 
 <br>
-[[File:Search results save on PC.jpg|800px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search%20results%20save%20on%20PC.jpg]]
 
 You can also download the entire database by clicking '''Export All''' in the '''Export Database''' section.
-[[File:Search cases export all HL.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_export_all%20HL.jpg]]
 
 The '''Export My Cases''' section allows you to export only your case data in CSV format:
-[[File:Search cases export mine HL.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_cases_export_mine%20HL.jpg]]
 
 === Downloaded data sheet ===
 '''A video tutorial on how to navigate the downloaded data sheet can be found [https://drive.google.com/file/d/1q64ZEtBp7XWMz7iQhOGyLPGmLsd_yd7M/view?usp=sharing here].'''
 ==== General organization ====
 The organization of the downloaded data sheet does not change no matter what search criteria were specified. The spreadsheet contains four main parts:
-[[File:Downloaded data sheet overview.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20overview.jpg]]
 * The '''General case information''' contains information such as FADAMA-assigned case ID, the date submitted to FADAMA, and the case year.
 ** '''''NOTE:''''' The case ID shown here is different from the ''actual case number''. Recall that actual case number is '''''not''''' shared with FADAMA users. This case ID was assigned by FADAMA when the case was submitted.
 * The '''Estimated biological profile information about the decedent''' section contains forensic anthropologists' estimates of the biological profile components from case reports.
