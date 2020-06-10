@@ -307,107 +307,107 @@ The organization of the downloaded data sheet does not change no matter what sea
 
 ==== Estimated biological profile information about the decedent ====
 In this section, the reported estimates of the biological profile for the downloaded cases will be displayed. The first column is the estimated sex of the decedent (denoted as '''FA Report: Sex'''):
-[[File:Downloaded data sheet FA estimates sex.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20FA%20estimates_sex.jpg]]
 
 This is followed by the estimated age range, displayed as one minimum age column and one maximum age column ('''FA Report: Minimum age''' and '''FA Report: Maximum age'''):
-[[File:Downloaded data sheet FA estimates age.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20FA%20estimates_age.jpg]]
 
 An estimated age notes column documenting relevant notes regarding age estimation (column header: '''FA Report: FA Age Notes'''):
-[[File:Downloaded data sheet FA estimates age notes.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20FA%20estimates_age%20notes.jpg]]
 
 A detailed estimated ancestry column ('''FA Report: Ancestry'''):
-[[File:Downloaded data sheet FA estimates ancestry.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20FA%20estimates_ancestry.jpg]]
 
 The estimated stature columns, recorded as one minimum stature and one maximum stature column (headers: '''FA Report: Minimum Stature''' and '''FA Report: Maximum Stature'''):
-[[File:Downloaded data sheet FA estimates stature.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20FA%20estimates_stature.jpg]]
 Stature could have been provided as centimeters or inches, and that is denoted in the parentheses.
 
 Blank cells indicate data on that component of the biological profile was not submitted to FADAMA.
-[[File:Downloaded data sheet FA estimates empty.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20FA%20estimates_empty.jpg]]
 In the above figure, the highlighted areas indicate these particular cases do not have estimated ancestry or estimated stature data.
 
 ==== Identified (actual) information about the decedent ====
 The next several columns are the identified information about the decedent, including the actual sex of the decedent (column header: '''Identified Sex'''):
-[[File:Downloaded data sheet actual ID sex.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20actual_ID_sex.jpg]]
 
 The identified age of the individual, with age units in a separate column (column headers denoted '''Identified Age''' and '''Identified Age Units'''):
-[[File:Downloaded data sheet actual ID age.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20actual_ID_age.jpg]]
 
 Identified (actual) race/ethnicity of the decedent (column header: '''Identified Race/Ethnicity'''):
-[[File:Downloaded data sheet actual ID race.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20actual_ID_race.jpg]]
 
 And the actual stature of the individual ('''Identified Stature'''), with units denoted in the parentheses:
-[[File:Downloaded data sheet actual ID stature.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20actual_ID_stature.jpg]]
 
 Each component of the biological profiles also has a notes section associated with it, to provide some insights about the identified information:
-[[File:Downloaded data sheet actual bp NOTES.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20actual_bp_NOTES.jpg]]
 
 You can also view '''Information Source''' and '''Case Notes''' in their respective columns, to assist you in contextualizing the data provided:
-[[File:Downloaded data sheet actual caseNOTES.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/downloaded%20data%20sheet%20actual_caseNOTES.jpg]]
 
 Blanks cells in this section means the information was not provided during case submission.
 
 ==== Method data ====
 All method data have a three-row header in the data sheet.
-[[File:Method headers.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method_headers.jpg]]
 
 The first row represents which component of the biological profile the method belongs to, for example, the following row 1 header shows the method is a sex estimation method:
-[[File:Method headers row 1.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method_headers_row%201.jpg]]
 Sex estimation methods (denoted '''Sex Method''' in the header) comprise the first part of the method data portion of the data sheet, they are followed by age estimation methods ('''Age Method'''), methods for ancestry estimation ('''Ancestry Method''') and stature methods ('''Stature Method''').
 
 The second row shows the method name, in this example, the method is FORDISC:
-[[File:Method headers row 2.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method_headers_row%202.jpg]]
 
 The third row is the headers for the detailed method data:
-[[File:Method headers row 3.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method_headers_row%203.jpg]]
 
 For the detailed method data, the first column is always '''Method used?''', indicating whether this method was used and submitted for a particular case:
-[[File:Method data method used.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method%20data_method%20used.jpg]]
 Here the "Y” indicates yes, this method was used and submitted. A “N” indicates otherwise.
 
 The second column is the method outcome for this method, in this case, the header '''Estimated outcome''' indicates the practitioner's interpretation of sex estimation outcome using FORDISC:
-[[File:Method data method outcome.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method%20data_method%20outcome.jpg]]
 
 The rest of the columns are the method details. In the case of FORDISC, these details include classification statistics, reference groups included in the analysis, and the specific reference group that FORDISC classified this case as, among others:
-[[File:Method data method details.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method%20data_method%20details.jpg]]
 
 In the following example, the method is Spradley and Jantz 2011 postcranial metric sex estimation, as indicated in the first two rows of the three-row headers:
-[[File:Method data spradley and jantz HL.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method%20data_spradley%20and%20jantz_HL.jpg]]
 
 The first two columns again indicated whether the method was used and submitted ('''Method used?''' column) and the outcome of this method ('''Estimated outcome''' column):
-[[File:Method data spradley and jantz first two col.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method%20data_spradley%20and%20jantz_first%20two%20col.jpg]]
 
 For Spradley and Jantz 2011, the data stored in the data sheet are:
 * The classification results from reference group-specific multivariate discriminant function analysis. In the following figure, results from discriminant function using clavicle measurements were highlighted. Reference group is indicated in the parentheses:
-[[File:Method data spradley and jantz DFA results.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method%20data_spradley%20and%20jantz_DFA%20results.jpg]]
 In this example, both American White- and American Black-specific discriminant function indicated this individual is female:
-[[File:Method data spradley and jantz DFA results 2.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method%20data_spradley%20and%20jantz_DFA%20results%202.jpg]]
 * For individual measurements, whether reference group-specific univariate sectioning point was used, and if so, the result of the sectioning point classification:
-[[File:Method data spradley and jantz univarite sectioning point.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method%20data_spradley%20and%20jantz_univarite%20sectioning%20point.jpg]]
 In this example, the sectioning point for clavicle maximum length was not used but the Black American-specific sectioning point for clavicle midshaft saggital diameter was used, and the result indicated this individual is female:
-[[File:Method data spradley and jantz univarite sectioning point HL.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method%20data_spradley%20and%20jantz_univarite%20sectioning%20point_HL.jpg]]
 * The actual number of the individual measurements:
-[[File:Method data spradley and jantz actual measurements.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/method%20data_spradley%20and%20jantz_actual%20measurements.jpg]]
 
 == Miscellaneous ==
 === Edit profile ===
 You can edit your profile in the database by clicking '''PROFILE''' in the left menu:
-[[File:Select edit profile.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/select%20edit%20profile.jpg]]
 
 You will be directed to an '''Edit Profile''' page where you can update your profile information as needed:
-[[File:Edit profile.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/edit_profile.jpg]]
 
 After making sure all the correct information were filled in, click on the '''Update Profile''' button to save your edits:
-[[File:Edit profile 2 circle.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/edit_profile%202%20circle.jpg]]
 
 === Case Notes ===
 The '''Case Notes''' section on the '''Case Information''' page is there for you to provide more contexts about your case and help FADAMA users better utilize the case data. For example, you can put in relevant information about the methods used:
-[[File:Case notes examples 1.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20notes_examples%201.jpg]]
 
 You can also use '''Case Notes''' to provide information about the condition of the remains, and how that affects the methods you used:
-[[File:Case notes examples 2.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20notes_examples%202.jpg]]
 
 For certain methods, you might want to indicate the results from both sides. In addition to select multiple options during '''Add Methods''', you can indicate the results from different sides in the '''Case Notes''' as well:
-[[File:Case notes examples 3.jpg|1000px|center]]
+[[https://github.com/andicyim/FADAMA/blob/master/Wiki/case%20notes_examples%203.jpg]]
 
 Please note that these are just examples, we ask you to kindly utilize the '''Case Notes''' section to provide as much information about your case if at all possible.
