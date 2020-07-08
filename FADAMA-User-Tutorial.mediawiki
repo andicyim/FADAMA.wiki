@@ -65,9 +65,10 @@ The left menu panel includes '''MY CASES''', '''ADD CASE''', '''SEARCH''', '''PR
 
 == Basic functionality ==
 
-'''A video tutorial on the basic functionality can be found [https://drive.google.com/file/d/1xWtxPCBWRiJBPPtdgBphX-U0utIfbp9J/view?usp=sharing here].'''
-
 === Start a new submission ===
+
+'''A video tutorial on the basic functionality (including start a new submission, add methods, and submit a case) can be found [https://drive.google.com/file/d/1xWtxPCBWRiJBPPtdgBphX-U0utIfbp9J/view?usp=sharing here].'''
+
 To start a new case, click on '''ADD CASE''' from the left menu panel:
 [[https://github.com/andicyim/FADAMA/blob/master/Wiki/select%20add%20case.jpg]]
 
