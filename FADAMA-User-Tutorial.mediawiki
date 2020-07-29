@@ -207,10 +207,10 @@ The case will be removed from the database:
 However, we cannot remove cases from any data that was already downloaded by our users. This means that you will not be able to remove cases from any past download or any past backup.
 
 == Search and data download ==
+=== Search cases ===
 
 '''A video tutorial on search and data download can be found [https://andicyim.github.io/FADAMA/Videos/FADAMA_tutorial_2_0414.mp4 here].'''
 
-=== Search cases ===
 To access '''Search Cases''' page, click on '''Search''' in the left menu panel:
 [[https://github.com/andicyim/FADAMA/blob/master/Wiki/search_selection_left.jpg]]
 
